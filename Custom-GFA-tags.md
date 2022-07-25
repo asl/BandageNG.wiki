@@ -16,7 +16,7 @@ The following tags could be used to specify depth of a node. Note that they are 
 | `LB` (aka "Label") | String | Custom label for a node |
 | `L2` (aka "Label for second node") | String | Custom label for reverse-complementary node |
 
-# Styling
+## Styling
 | Tag name  | Expected type | Description |
 | ------------- | ------------- | ------------- |
 | `CB` (aka "Color") | String | Custom color for a node / edge |
