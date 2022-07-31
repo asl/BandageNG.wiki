@@ -21,8 +21,9 @@ The following tags could be used to specify depth of a node. Note that they are 
 | ------------- | ------------- | ------------- |
 | `CB` (aka "Color") | String | Custom color for a node / edge |
 | `C2` (aka "Color for second node / edge") | String | Custom color for reverse-complementary node / edge |
-
-Any color supported by [QColor](https://doc.qt.io/qt-6/qcolor.html#setNamedColor) is accepted.
+| `WD` (aka "Edge width") | Float or Integer | Custom width for an edge |
+| `PS` (aka "Pen style") | Integer | Pen style used to draw edge (see [Qt docs](https://doc.qt.io/qt-6/qt.html#PenStyle-enum) for information of meaning of values |
+Any color supported by [QColor](https://doc.qt.io/qt-6/qcolor.html#setNamedColor) is accepted. Note that if edge width is overridden, then pen style should be explicitly specified for jump links. 
 
 ## Other
 | Tag name  | Expected type | Description |
