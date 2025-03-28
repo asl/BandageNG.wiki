@@ -19,7 +19,7 @@ The following tags could be used to specify depth of a node. Note that they are 
 ## Styling
 | Tag name  | Expected type | Description |
 | ------------- | ------------- | ------------- |
-| `CB` (aka "Color") | String | Custom color for a node / edge (see [Qt docs](https://doc.qt.io/qt-6/qcolor.html#fromString) for set of supported values) |
+| `CL` (aka "Color") | String | Custom color for a node / edge (see [Qt docs](https://doc.qt.io/qt-6/qcolor.html#fromString) for set of supported values) |
 | `C2` (aka "Color for second node / edge") | String | Custom color for reverse-complementary node / edge |
 | `WD` (aka "Edge width") | Float or Integer | Custom width for an edge |
 | `PS` (aka "Pen style") | Integer | Pen style used to draw edge (see [Qt docs](https://doc.qt.io/qt-6/qt.html#PenStyle-enum) for information of meaning of values) |
